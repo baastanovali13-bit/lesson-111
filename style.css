@@ -1,0 +1,43 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.h2 {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 100%;
+}
+
+.click-btn {
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 2px solid chocolate;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 80%;
+    color: white;
+    width: 100px;
+    height: 50px;
+    padding: 10px 20px;
+}
+
+.h22 {
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 100%;
+}
+
+.click-btn1 {
+    background-color: chocolate;
+    border-radius: 10px;
+    border: 2px solid chocolate;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 80%;
+    color: white;
+    width: 100px;
+    height: 50px;
+    padding: 10px 20px;
+}
